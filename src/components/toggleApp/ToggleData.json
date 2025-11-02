@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "question": "What is React?",
+    "answer": "React is a JavaScript library for building user interfaces, developed and maintained by Meta (Facebook)."
+  },
+  {
+    "id": 2,
+    "question": "What is JSX in React?",
+    "answer": "JSX is a syntax extension that lets you write HTML-like code inside JavaScript, making UI development easier."
+  },
+  {
+    "id": 3,
+    "question": "What are Components and Props?",
+    "answer": "Components are reusable pieces of UI, and props are the way to pass data into them."
+  },
+  {
+    "id": 4,
+    "question": "What is State and Lifecycle in React?",
+    "answer": "State allows components to track and update dynamic data, while lifecycle methods control how components behave over time."
+  },
+  {
+    "id": 5,
+    "question": "How does React handle events?",
+    "answer": "React uses event handlers like onClick or onChange to handle user interactions smoothly."
+  },
+  {
+    "id": 6,
+    "question": "What is Conditional Rendering in React?",
+    "answer": "Conditional rendering in React lets you display UI elements only when certain conditions are met."
+  },
+  {
+    "id": 7,
+    "question": "What are Lists and Keys in React?",
+    "answer": "Lists help render multiple items dynamically, and keys give each element a unique identity for better performance."
+  },
+  {
+    "id": 8,
+    "question": "How are Forms handled in React?",
+    "answer": "Controlled components keep form inputs in sync with React state, giving you full control over user input."
+  },
+  {
+    "id": 9,
+    "question": "What are React Hooks?",
+    "answer": "Hooks like useState and useEffect allow you to add state and side effects to functional components."
+  },
+  {
+    "id": 10,
+    "question": "What is the Context API in React?",
+    "answer": "The Context API enables sharing state across components without prop drilling, useful for global data."
+  }
+]
