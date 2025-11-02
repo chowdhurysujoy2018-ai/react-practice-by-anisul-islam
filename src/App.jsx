@@ -12,11 +12,8 @@ import Routing from './components/routes/Routing'
 import ProtectNavbar from './components/protectRouter/ProtectNavbar'
 import Layout from './components/protectRouter/Layout'
 
-
-
 function App() {
  
-
   return (
     <>
       <h1 className='text-4xl text-center font-bold uppercase text-[#000000] mb-[10px] py-[10px] bg-[silver] sticky top-[0px] z-10'>Welcome to react learn step by step</h1>
